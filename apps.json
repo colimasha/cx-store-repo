@@ -26,6 +26,15 @@
     "repo": "colimasha/recipee-apk",
     "apkAssetName": "recipee.apk"
   },
+      {
+    "id": "pulse-player",
+    "name": "Pulse Player",
+    "description": "A media player for Android devices. Supports a wide range of audio and video formats, playlists, and more. Enjoy your media with ease.",
+    "category": "Entertainment",
+    "iconUrl": "https://raw.githubusercontent.com/colimasha/cx-store-repo/main/icons/pulse-player.png",
+    "repo": "colimasha/pulse-player-apk",
+    "apkAssetName": "pulse-player.apk"
+  },
      {
     "id": "no-fap",
     "name": "No-Fap",
