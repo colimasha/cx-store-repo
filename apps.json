@@ -26,6 +26,15 @@
     "repo": "colimasha/recipee-apk",
     "apkAssetName": "recipee.apk"
   },
+     {
+    "id": "pricey",
+    "name": "Pricey",
+    "description": "Track prices and find the best deals. Discover the lowest prices for your favorite products across multiple retailers.",
+    "category": "Shopping",
+    "iconUrl": "https://raw.githubusercontent.com/colimasha/cx-store-repo/main/icons/pricey.png",
+    "repo": "colimasha/pricey-apk",
+    "apkAssetName": "pricey.apk"
+  },
       {
     "id": "pulse-player",
     "name": "Pulse Player",
